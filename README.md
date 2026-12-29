@@ -19,13 +19,15 @@ There is no account and no list of paid exceptions, and it sends nothing anywher
 
 ## Install
 
-**Coming soon to the Chrome Web Store.** It is in testing now. The link will be here once Google has approved it.
+**Coming soon to the Chrome Web Store.** Version 1.0 is being reviewed by Google. The link will be here as soon as it is approved.
 
 It needs Chrome 159 or later, on Windows or Mac.
 
 ## Something wrong?
 
 No blocker gets every site right. [Report a problem](https://github.com/Kunal22shah/noirpane/issues/new/choose) and name the site. Until it is fixed, you can [turn Noirpane off for that site](HOW-TO.md#a-site-does-not-work).
+
+No GitHub account? Write to [noirpaneapp@gmail.com](mailto:noirpaneapp@gmail.com).
 
 ## About this repository
 

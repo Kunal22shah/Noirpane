@@ -4,7 +4,7 @@ The last two numbers of a version are the day and time it was built. Versions th
 
 ## 1.0
 
-The first release.
+The first release, now in review for the Chrome Web Store.
 
 - Blocks ads, trackers, pop-ups, cookie banners and YouTube video ads
 - Zap element removes anything else by hand

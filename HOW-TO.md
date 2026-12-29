@@ -17,6 +17,8 @@ Click the power button again to turn it back on.
 1. Click the Noirpane button, then **Zap element**.
 2. Point at the thing you want gone, and click it.
 
+![Zap element pointing at a box on a page](images/screenshot-3-zap.png)
+
 It stays gone on that site. To bring it back, open the settings (the gear in the pop-up) and look under **Zapped elements**.
 
 ## Turn off one kind of blocking
@@ -28,6 +30,8 @@ It stays gone on that site. To bring it back, open the settings (the gear in the
 Click **Pause** in the pop-up, and **Resume** when you are done.
 
 ## Questions
+
+Is yours not here? [Ask on GitHub](https://github.com/Kunal22shah/noirpane/issues/new/choose) or write to [noirpaneapp@gmail.com](mailto:noirpaneapp@gmail.com).
 
 **Why do I still see an offer from the site itself?**
 A site's own promotions often look like the rest of the page. Use Zap element.
