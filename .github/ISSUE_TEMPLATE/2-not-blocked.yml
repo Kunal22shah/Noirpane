@@ -1,0 +1,39 @@
+name: Something was not blocked
+description: An ad, pop-up or cookie banner came through.
+title: 'Not blocked: '
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Everyone can read this. Leave out passwords, email addresses and links with personal details.
+  - type: input
+    id: site
+    attributes:
+      label: Which page?
+      placeholder: https://example.com/page
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What came through?
+      description: A screenshot helps. Drag it into the box.
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Computer
+      options:
+        - Windows
+        - Mac
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of Noirpane
+      description: At the bottom of the settings page.
+    validations:
+      required: false

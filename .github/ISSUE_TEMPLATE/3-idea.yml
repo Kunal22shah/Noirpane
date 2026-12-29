@@ -1,0 +1,14 @@
+name: Idea or question
+description: Something you miss, or want to know.
+title: ''
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: Everyone can read this. Leave out passwords, email addresses and links with personal details.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea or question
+    validations:
+      required: true
